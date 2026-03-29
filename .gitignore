@@ -1,0 +1,12 @@
+.env
+**/__pycache__/
+backend/venv/
+mongo_data/
+qdrant_storage/
+node_modules/
+.DS_Store
+*.pyc
+*.pyo
+*.pyd
+.db
+.sqlite

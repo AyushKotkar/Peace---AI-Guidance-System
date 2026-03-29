@@ -1,0 +1,37 @@
+[
+  {
+    "chapter": 2,
+    "verse": 14,
+    "translation": "O son of Kunti, the nonpermanent appearance of happiness and distress, and their disappearance in due course, are like the appearance and disappearance of winter and summer seasons. They arise from sense perception, O scion of Bharata, and one must learn to tolerate them without being disturbed.",
+    "commentary": "Life is filled with ups and downs. Accepting this impermanence is the key to mental stability.",
+    "themes": ["fear", "attachment", "chaos"]
+  },
+  {
+    "chapter": 2,
+    "verse": 47,
+    "translation": "You have a right to perform your prescribed duty, but you are not entitled to the fruits of action. Never consider yourself the cause of the results of your activities, and never be attached to not doing your duty.",
+    "commentary": "Focus on the work itself and not the rewards. Attachment to results brings anxiety.",
+    "themes": ["duty", "failure", "attachment"]
+  },
+  {
+    "chapter": 3,
+    "verse": 8,
+    "translation": "Perform your prescribed duty, for doing so is better than not working. One cannot even maintain one's physical body without work.",
+    "commentary": "Action is superior to inaction. Evading duties does not lead to spiritual or material success.",
+    "themes": ["duty", "purpose", "confusion"]
+  },
+  {
+    "chapter": 6,
+    "verse": 5,
+    "translation": "One must deliver himself with the help of his mind, and not degrade himself. The mind is the friend of the conditioned soul, and his enemy as well.",
+    "commentary": "Our mind can be our greatest ally when controlled, or our worst foe when left unmanaged.",
+    "themes": ["confusion", "fear", "failure"]
+  },
+  {
+    "chapter": 18,
+    "verse": 47,
+    "translation": "It is better to engage in one's own occupation, even though one may perform it imperfectly, than to accept another's occupation and perform it perfectly.",
+    "commentary": "Stay true to your own path and calling. Copying others leads to discontent.",
+    "themes": ["purpose", "confusion", "comparison"]
+  }
+]
